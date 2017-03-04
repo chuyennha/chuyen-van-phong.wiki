@@ -1,6 +1,6 @@
 Lựa chọn thời điểm nào trong năm phù hợp nhất cho việc tiến hành chuyển nhà là vấn đề được nhiều gia đình quan tâm hiện nay. Trong bài viết dưới đây, chúng tôi sẽ chia sẻ với các bạn những ưu nhược điểm của từng thời điểm chuyển nhà trong năm, hi vọng sẽ giúp bạn giải đáp được thắc mắc trên. Mời các bạn cùng theo dõi!
 
-https://s-media-cache-ak0.pinimg.com/originals/1d/ef/26/1def264aa15d544bed3b481b381eda5e.jpg
+![](https://s-media-cache-ak0.pinimg.com/originals/1d/ef/26/1def264aa15d544bed3b481b381eda5e.jpg)
 
 _Lựa chọn thời điểm nào để chuyển nhà?_
 
@@ -10,7 +10,7 @@ Mùa xuân là thời điểm bắt đầu một năm mới với khí hậu th�
 
 Mùa xuân gắn liền với tiết Thanh minh, với lễ Tảo mộ của người Việt. Theo quan niệm tín ngưỡng dân gian, kiêng chuyển nhà trong tháng 3 âm lịch vì cho rằng việc này sẽ làm ảnh hưởng đến vong linh người đã khuất, không tốt cho gia chủ. Do đó, bạn cần cân nhắc kỹ càng việc chuyển nhà vào thời điểm này.
 
-https://s-media-cache-ak0.pinimg.com/originals/8f/67/02/8f67023a36b6d845ce8760161050d387.jpg
+![](https://s-media-cache-ak0.pinimg.com/originals/8f/67/02/8f67023a36b6d845ce8760161050d387.jpg)
 
 _Chuyển nhà mùa hè khá vất vả vì thời tiết_
 
